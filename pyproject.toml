@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sabine-treesitter"
+version = "1.0.0"
+description = "Sabine Core — Code parser (tree-sitter). Parse 50+ languages to AST."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "SmokerGreenOG"}]
+dependencies = [
+    "tree-sitter>=0.21,<0.22",
+    "tree-sitter-languages>=1.10,<2.0",
+]
+keywords = ["parser", "ast", "tree-sitter", "code-analysis"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Compilers",
+]
+
+[tool.setuptools.packages.find]
+include = ["sabine_treesitter*"]
